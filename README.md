@@ -144,4 +144,4 @@ The reconstructed source compiles and links, with the original tools, back into 
 
 ## Copyright
 
-MacAPL 2.11 and its documentation are © 1987 Leptonic Systems Co. The original files are included only for study. This repository is private and not for redistribution. The analysis, tools and Ghidra scripts were written for this project.
+MacAPL 2.11 and its documentation are © 1987 Leptonic Systems Co. The original files are included only for study and are not for redistribution. The analysis, tools and Ghidra scripts were written for this project.
