@@ -21,7 +21,7 @@ import java.nio.file.*;
 import java.util.*;
 
 public class MacAPLRuntime extends GhidraScript {
-    static final String DIR = "/Users/sarnau/Downloads/MacAPL/Extracted/MacAPL/ghidra/";
+    static final String DIR = "/Users/sarnau/Downloads/MacAPL-Macintosh-recon/Extracted/MacAPL/ghidra/";
     static final CategoryPath APL = new CategoryPath("/MacAPL"), MAC = new CategoryPath("/MacOS");
     DataTypeManager dtm;
     DataType apl(String n) { return dtm.getDataType(APL, n); }

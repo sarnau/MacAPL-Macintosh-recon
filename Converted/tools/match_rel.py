@@ -1,7 +1,7 @@
 import sys, re, glob, os, json, struct
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from consulair_rel import sections
 CONS = '/Users/sarnau/Downloads/Gato/other-versions/mac/consulair/files'
-APP = '/Users/sarnau/Downloads/MacAPL/Extracted/MacAPL/raw/CODE'
+APP = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'Extracted', 'MacAPL', 'raw', 'CODE')
 # official spelling from the library sources
 case = {}
 for f in glob.glob(CONS + '/**/*', recursive=True):

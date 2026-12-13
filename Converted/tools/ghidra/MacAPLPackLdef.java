@@ -14,7 +14,7 @@ import ghidra.program.model.symbol.SourceType;
 import java.nio.file.*;
 
 public class MacAPLPackLdef extends GhidraScript {
-    static final String RAW = "/Users/sarnau/Downloads/MacAPL/Extracted/MacAPL/raw/";
+    static final String RAW = "/Users/sarnau/Downloads/MacAPL-Macintosh-recon/Extracted/MacAPL/raw/";
 
     MemoryBlock block(String name, long base, String file, String comment) throws Exception {
         Memory mem = currentProgram.getMemory();

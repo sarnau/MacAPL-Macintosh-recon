@@ -16,7 +16,7 @@ import java.nio.file.*;
 import java.util.*;
 
 public class MacAPLTraps extends GhidraScript {
-    static final String DIR = "/Users/sarnau/Downloads/MacAPL/Extracted/MacAPL/ghidra/";
+    static final String DIR = "/Users/sarnau/Downloads/MacAPL-Macintosh-recon/Extracted/MacAPL/ghidra/";
     static final long STUBS = 0x00F00000L;
     Address a(long v) { return currentProgram.getAddressFactory().getDefaultAddressSpace().getAddress(v); }
 

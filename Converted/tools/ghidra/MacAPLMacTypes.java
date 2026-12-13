@@ -18,7 +18,7 @@ import java.nio.file.*;
 import java.util.*;
 
 public class MacAPLMacTypes extends GhidraScript {
-    static final String DIR = "/Users/sarnau/Downloads/MacAPL/Extracted/MacAPL/ghidra/mactypes/";
+    static final String DIR = "/Users/sarnau/Downloads/MacAPL-Macintosh-recon/Extracted/MacAPL/ghidra/mactypes/";
     static final CategoryPath MAC = new CategoryPath("/MacOS");
     DataTypeManager dtm;
 

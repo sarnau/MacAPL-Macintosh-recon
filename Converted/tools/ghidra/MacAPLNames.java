@@ -12,7 +12,7 @@ import com.google.gson.*;
 import java.nio.file.*;
 
 public class MacAPLNames extends GhidraScript {
-    static final String F = "/Users/sarnau/Downloads/MacAPL/Extracted/MacAPL/ghidra/analysis_names.json";
+    static final String F = "/Users/sarnau/Downloads/MacAPL-Macintosh-recon/Extracted/MacAPL/ghidra/analysis_names.json";
     public void run() throws Exception {
         JsonObject s = JsonParser.parseString(new String(Files.readAllBytes(Paths.get(F)))).getAsJsonObject();
         Listing lst = currentProgram.getListing(); SymbolTable st = currentProgram.getSymbolTable();

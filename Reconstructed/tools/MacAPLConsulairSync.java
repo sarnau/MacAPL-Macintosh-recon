@@ -23,7 +23,7 @@ import java.util.*;
 import java.util.regex.*;
 
 public class MacAPLConsulairSync extends GhidraScript {
-    static final String GEN = "/Users/sarnau/Downloads/MacAPL/Reconstructed/tools/gen/";
+    static final String GEN = "/Users/sarnau/Downloads/MacAPL-Macintosh-recon/Reconstructed/tools/gen/";
     // Ghidra's comment is newer than the gen file's (it names the reference the gen file lacks)
     static final Set<String> KEEP_GHIDRA_COMMENT = new HashSet<>(Arrays.asList("ScrollStepAction"));
     DataTypeManager dtm;

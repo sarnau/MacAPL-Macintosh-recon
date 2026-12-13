@@ -10,7 +10,7 @@ import java.io.*;
 import java.util.*;
 
 public class MacAPLExport extends GhidraScript {
-    static final String OUT = "/Users/sarnau/Downloads/MacAPL/Extracted/MacAPL/ghidra/decomp/";
+    static final String OUT = "/Users/sarnau/Downloads/MacAPL-Macintosh-recon/Extracted/MacAPL/ghidra/decomp/";
     public void run() throws Exception {
         new File(OUT).mkdirs();
         DecompInterface di = new DecompInterface();

@@ -15,7 +15,7 @@ import java.math.BigInteger;
 import java.nio.file.*;
 
 public class MacAPLSetup extends GhidraScript {
-    static final String DIR = "/Users/sarnau/Downloads/MacAPL/Extracted/MacAPL/ghidra/";
+    static final String DIR = "/Users/sarnau/Downloads/MacAPL-Macintosh-recon/Extracted/MacAPL/ghidra/";
     Address a(long v) { return currentProgram.getAddressFactory().getDefaultAddressSpace().getAddress(v); }
 
     public void run() throws Exception {

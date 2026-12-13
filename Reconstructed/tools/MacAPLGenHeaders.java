@@ -30,7 +30,7 @@ public class MacAPLGenHeaders extends GhidraScript {
      if (t instanceof Composite && t.getCategoryPath().toString().equals("/MacAPL")) order(t,out,done); }
    out.add(d); }
  public void run() throws Exception {
-  String dir="/Users/sarnau/Downloads/MacAPL/Reconstructed/tools/gen/"; new File(dir).mkdirs();
+  String dir="/Users/sarnau/Downloads/MacAPL-Macintosh-recon/Reconstructed/tools/gen/"; new File(dir).mkdirs();
   DataTypeManager dtm=currentProgram.getDataTypeManager(); Category c=dtm.getCategory(new CategoryPath("/MacAPL"));
   List<DataType> all=new ArrayList<>(Arrays.asList(c.getDataTypes()));
   PrintWriter w=new PrintWriter(dir+"gen_types.h"); PrintWriter as=new PrintWriter(dir+"gen_asserts.h");
